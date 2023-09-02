@@ -127,3 +127,43 @@ Authorization
 3. tag_package_list:{`id`}<br>
 4. organization_package_list:{`id`}<br>
 > 若不存在上述任何一個條件，則會被回傳`403`
+
+## 對指定資料集更新指定使用者之權限
+```
+post localhost:9000/api/ckan/collaborator_edit
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(指定資料集之id/name欄位)**<br>
+2. **\*userID(指定使用者之id/name欄位)**<br>
+3. **\*role(指定權限等級)**<br>
+  > `admin`/`editor`/`member`
+
+## 對指定組織更新指定使用者之權限
+```
+post localhost:9000/api/ckan/organization_member_edit
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(指定組織之id/name欄位)**<br>
+2. **\*userID(指定使用者之id/name欄位)**<br>
+3. **\*role(指定權限等級)**<br>
+  > `admin`/`editor`/`member`
