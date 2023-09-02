@@ -117,8 +117,10 @@ post localhost:9000/api/ckan/package_filter
 正常頁面響應：{success:200,conditions:[條件列表],data:[資料集列表]}<br>
 正常命令響應：200 or 304<br>
 
-#### headers
-Authorization(ckan token)
+### (必要)Header參數
+```
+Authorization
+```
 ### application/json指定參數之定義
 1. package_search:{searchQuery,begin,limit}<br>
 2. group_package_list:{`id`}<br>
