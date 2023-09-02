@@ -15,3 +15,39 @@ Authorization
 1. **\*resource_id(指定附件之id欄位，陣列型態)**<br>
 > ex. {"resource_id": ["id1","id2"]}
 > 僅需傳private的附件id即可
+
+## 對指定資料集刪除指定使用者之權限
+```
+delete localhost:9000/api/ckan/collaborator_delete
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(指定資料集之id/name欄位)**<br>
+2. **\*userID(指定使用者之id/name欄位)**<br>
+
+## 對指定組織刪除指定使用者之權限
+```
+delete localhost:9000/api/ckan/organization_member_delete
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(指定組織之id/name欄位)**<br>
+2. **\*userID(指定使用者之id/name欄位)**<br>
