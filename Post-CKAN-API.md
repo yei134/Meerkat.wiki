@@ -6,7 +6,7 @@ post localhost:9000/api/ckan/
 正常頁面響應：ckan post api working well.<br>
 正常命令響應：ckan post api working well.<br>
 
-## 創建資料集
+## package_create｜創建資料集
 ```
 post localhost:9000/api/ckan/package_create
 ```
@@ -28,7 +28,7 @@ Authorization
 9. groups(資料集的擁有組織)<br>
 10. **\*private(請固定為false，私有的true由後端送出)**<br>
 
-## 編輯資料集
+## package_patch｜編輯資料集
 ```
 post localhost:9000/api/ckan/package_patch
 ```
@@ -49,7 +49,7 @@ Authorization
 8. owner_org(資料集的擁有組織)<br>
 9. groups(資料集的擁有組織)<br>
 
-## 對指定資料集添加附件
+## resource_create｜對指定資料集添加附件
 ```
 post localhost:9000/api/ckan/resource_create
 ```
@@ -70,7 +70,7 @@ Authorization
 3. **\*resourceName(檔案名稱)**
   > 請以file.name欄位代入填寫，中文檔名編譯問題，破問題。
 
-## 對指定資料集添加索引
+## index_create｜對指定資料集添加索引
 ```
 post localhost:9000/api/ckan/index_create
 ```
@@ -88,7 +88,7 @@ Authorization
 2. symptoms(病徵名稱陣列)<br>
 > 非包含_[type]_的特殊命名方式
 
-## 對指定附件更新資訊
+## resource_patch｜對指定附件更新資訊
 ```
 post localhost:9000/api/ckan/resource_patch
 ```
@@ -110,7 +110,7 @@ Authorization
 4. name(附件的顯示名稱)<br>
 >  附件命名規則：任意<br>
 
-## 獲得篩選條件資料集列表
+## package_filter｜獲得篩選條件資料集列表
 ```
 post localhost:9000/api/ckan/package_filter
 ```
@@ -128,7 +128,7 @@ Authorization
 4. organization_package_list:{`id`}<br>
 > 若不存在上述任何一個條件，則會被回傳`403`
 
-## 對指定資料集更新指定使用者之權限
+## collaborator_edit｜對指定資料集更新指定使用者之權限
 ```
 post localhost:9000/api/ckan/collaborator_edit
 ```
@@ -148,7 +148,7 @@ Authorization
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
-## 對指定組織更新指定使用者之權限
+## organization_member_edit｜對指定組織更新指定使用者之權限
 ```
 post localhost:9000/api/ckan/organization_member_edit
 ```
