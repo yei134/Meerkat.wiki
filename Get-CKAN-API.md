@@ -5,13 +5,14 @@ get localhost:9000/api/ckan/
 ```
 正常頁面響應：ckan get api working well.<br>
 正常命令響應：ckan get api working well.<br>
-## 獲得所有資料集列表
+## package_list｜獲得所有資料集列表
 ```
 get localhost:9000/api/ckan/package_list
 ```
 正常頁面響應：資料集之name的json格式<br>
 正常命令響應：200 or 304<br>
-## 獲得指定資料集資訊
+
+## package_show｜獲得指定資料集資訊
 ```
 get localhost:9000/api/ckan/package_show
 ```
@@ -28,7 +29,7 @@ Authorization(ckan token)
 ex.
 localhost:9000/api/ckan/package_show?datasetName=x-ray
 ```
-## 獲得資料集列表（附帶查詢、限制筆數等參數）
+## package_search｜獲得資料集列表（附帶查詢、限制筆數等參數）
 ```
 get localhost:9000/api/ckan/package_search
 ```
@@ -53,7 +54,7 @@ ex.
 get localhost:9000/api/ckan/package_search?limit=8
 ```
 
-## 獲得群組列表
+## group_list｜獲得群組列表
 ```
 get localhost:9000/api/ckan/group_list
 ```
@@ -64,7 +65,7 @@ ex.
 get localhost:9000/api/ckan/group_list
 ```
 
-## 獲得標籤列表
+## tag_list｜獲得標籤列表
 ```
 get localhost:9000/api/ckan/tag_list
 ```
@@ -72,12 +73,12 @@ get localhost:9000/api/ckan/tag_list
 正常命令響應：200 or 304<br>
 ```
 ex.
-get localhost:9000/api/ckan/ta_list
+get localhost:9000/api/ckan/tag_list
 ```
 
-## 獲得組織列表
+## organization_list｜獲得組織列表
 ```
-get localhost:9000/api/ckan/organization_package_list
+get localhost:9000/api/ckan/organization_list
 ```
 正常頁面響應：群組清單<br>
 正常命令響應：200 or 304<br>
@@ -86,7 +87,7 @@ ex.
 get localhost:9000/api/ckan/organization_list
 ```
 
-## 獲得指定群組資料集列表
+## group_package_list｜獲得指定群組資料集列表
 ```
 get localhost:9000/api/ckan/group_package_list
 ```
@@ -104,7 +105,7 @@ ex.
 get localhost:9000/api/ckan/group_package_list?id=medical-image
 ```
 
-## 獲得指定標籤資料集列表
+## tag_package_list｜獲得指定標籤資料集列表
 ```
 get localhost:9000/api/ckan/tag_package_list
 ```
@@ -123,11 +124,11 @@ ex.
 get localhost:9000/api/ckan/tag_package_list?id=mri
 ```
 
-## 獲得指定組織資料集列表
+## organization_package_list｜獲得指定組織資料集列表
 ```
 get localhost:9000/api/ckan/organization_package_list
 ```
-正常頁面響應：指定群組的資料集清單<br>
+正常頁面響應：指定組織的資料集清單<br>
 正常命令響應：200 or 304<br>
 
 #### headers
@@ -142,7 +143,7 @@ ex.
 get localhost:9000/api/ckan/organization_package_list?id=national-taipei-university-of-nursing-and-health-scienses
 ```
 
-## 獲得指定群組資訊
+## group_info｜獲得指定群組資訊
 ```
 get localhost:9000/api/ckan/group_info
 ```
@@ -161,7 +162,7 @@ ex.
 get localhost:9000/api/ckan/group_info?id=drone
 ```
 
-## 獲得指定標籤資訊
+## tag_info｜獲得指定標籤資訊
 ```
 get localhost:9000/api/ckan/tag_info
 ```
@@ -180,7 +181,7 @@ ex.
 get localhost:9000/api/ckan/tag_info?id=mri
 ```
 
-## 獲得指定群組資訊
+## organization_info｜獲得指定群組資訊
 ```
 get localhost:9000/api/ckan/organization_info
 ```
@@ -199,7 +200,7 @@ ex.
 get localhost:9000/api/ckan/organization_info?id=national-taipei-university-of-nursing-and-health-scienses
 ```
 
-## 獲得指定資料集協作者列表
+## collaborator_list｜獲得指定資料集協作者列表
 ```
 get localhost:9000/api/ckan/collaborator_list
 ```
@@ -218,7 +219,7 @@ ex.
 get localhost:9000/api/ckan/collaborator_list?id=testapi
 ```
 
-## 獲得指定使用者名下有參與的協作資料集列表
+## collaborator_list_for_user｜獲得指定使用者名下有參與的協作資料集列表
 ```
 get localhost:9000/api/ckan/collaborator_list_for_user
 ```
@@ -237,7 +238,7 @@ ex.
 get localhost:9000/api/ckan/collaborator_list_for_user?id=test1
 ```
 
-## 獲得指定使用者所隸屬的組織列表
+## organization_list_for_user｜獲得指定使用者所隸屬的組織列表
 ```
 get localhost:9000/api/ckan/organization_list_for_user
 ```
