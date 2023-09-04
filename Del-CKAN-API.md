@@ -51,3 +51,21 @@ Authorization
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定組織之id/name欄位)**<br>
 2. **\*userID(指定使用者之id/name欄位)**<br>
+
+## group_member_delete｜群組剔除指定使用者
+```
+delete localhost:9000/api/ckan/group_member_delete
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(群組id/name欄位)**<br>
+2. **\*user(要剔除的使用者帳號id/name欄位)**<br>
