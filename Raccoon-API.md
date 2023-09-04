@@ -1,4 +1,4 @@
-# 對病徵索引做GET請求
+## studies｜對病徵索引做GET請求
 ```
 get localhost:9000/api/raccoon/studies
 ```
@@ -11,7 +11,7 @@ localhost:9000/api/raccoon/studies?id=0fff9e61-1a98-40e8-a3d4-3b5756e3a9d4
 ```
 
 # 【廢棄】對RACCOON做POST請求 & 新增索引檔
-## 對空的病徵做新索引檔
+## studiesNew｜對空的病徵做新索引檔
 ```
 post localhost:9000/api/raccoon/studiesNew
 ```
@@ -32,7 +32,7 @@ ex.
 localhost:9000/api/raccoon/studiesNew
 ```
 
-## 對既有的病徵追加影像
+## studiesAppend｜對既有的病徵追加影像
 ```
 post localhost:9000/api/raccoon/studiesAppend
 ```
@@ -55,7 +55,7 @@ localhost:9000/api/raccoon/studiesAppend
 
 # 對RACCOON做DELETE請求 & 刪除索引檔影像
 
-## 對既有的病徵刪除影像
+## studiesDelete｜對既有的病徵刪除影像
 ```
 delete localhost:9000/api/raccoon/studiesDelete
 ```
