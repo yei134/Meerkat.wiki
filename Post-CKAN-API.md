@@ -25,8 +25,7 @@ Authorization
 6. **\*maintainer_email(資料集的維護者電郵欄位)**<br>
 7. notes(資料集的描述說明欄位)<br>
 8. **\*owner_org(資料集的擁有組織)**<br>
-9. groups(資料集的擁有組織)<br>
-10. **\*private(請固定為false，私有的true由後端送出)**<br>
+9. **\*group(資料集的擁有群組)**<br>
 
 ## package_patch｜編輯資料集
 ```
@@ -164,6 +163,6 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定組織之id/name欄位)**<br>
-2. **\*userID(指定使用者之id/name欄位)**<br>
+2. **\*user(指定使用者之id/name欄位)**<br>
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
