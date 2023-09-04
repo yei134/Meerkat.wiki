@@ -1,4 +1,4 @@
-## 對指定附件進行刪除
+## resource_delete｜對指定附件進行刪除
 ```
 delete localhost:9000/api/ckan/resource_delete
 ```
@@ -16,7 +16,7 @@ Authorization
 > ex. {"resource_id": ["id1","id2"]}
 > 僅需傳private的附件id即可
 
-## 對指定資料集刪除指定使用者之權限
+## collaborator_delete｜對指定資料集刪除指定使用者之權限
 ```
 delete localhost:9000/api/ckan/collaborator_delete
 ```
@@ -34,7 +34,7 @@ Authorization
 1. **\*id(指定資料集之id/name欄位)**<br>
 2. **\*userID(指定使用者之id/name欄位)**<br>
 
-## 對指定組織刪除指定使用者之權限
+## organization_member_delete｜對指定組織刪除指定使用者之權限
 ```
 delete localhost:9000/api/ckan/organization_member_delete
 ```
