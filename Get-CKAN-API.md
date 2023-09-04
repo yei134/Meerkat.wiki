@@ -60,9 +60,14 @@ get localhost:9000/api/ckan/group_list
 ```
 正常頁面響應：群組清單<br>
 正常命令響應：200 or 304<br>
+
+### 指定參數之定義
+#### params
+1. id(組織id/name欄位)<br>
+  > 若不填入id則回傳所有群組
 ```
 ex.
-get localhost:9000/api/ckan/group_list
+get localhost:9000/api/ckan/group_list?id=cdc
 ```
 
 ## tag_list｜獲得標籤列表
