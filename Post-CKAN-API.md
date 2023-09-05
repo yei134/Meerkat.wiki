@@ -187,7 +187,7 @@ Authorization
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
-## organization_group_append｜給指定組織下新增群組
+## organization_group_append｜給指定組織新增群組
 ```
 post localhost:9000/api/ckan/organization_group_append
 ```
@@ -203,5 +203,6 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*name(指定群組之name欄位)**<br>
-2. **\*owner_org(指定組織之id/name欄位)**<br>
+2. **\*owner_org(指定組織之name欄位)**<br>
 3. **\*title(指定群組之顯示標題)**<br>
+  > 若新增的是`既有群組`，則此項不填
