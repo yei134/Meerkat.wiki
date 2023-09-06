@@ -27,27 +27,6 @@ Authorization
 8. **\*owner_org(資料集的擁有組織)**<br>
 9. **\*group(資料集的擁有群組)**<br>
 
-## package_patch｜編輯資料集
-```
-post localhost:9000/api/ckan/package_patch
-```
-正常頁面響應：{`status`: {`private`: `200`},{`public`: `200`}}<br>
-### (必要)Header參數
-```
-Authorization
-```
-
-### body指定參數之定義(非全數，\*為必填)
-1. **\*id(資料集的name/id欄位)**<br>
-2. title(資料集的標題欄位)<br>
-3. author(資料集的作者欄位)<br>
-4. author_email(資料集的作者電郵欄位)<br>
-5. maintainer(資料集的維護者欄位)<br>
-6. maintainer_email(資料集的維護者電郵欄位)<br>
-7. notes(資料集的描述說明欄位)<br>
-8. owner_org(資料集的擁有組織)<br>
-9. groups(資料集的擁有組織)<br>
-
 ## resource_create｜對指定資料集添加附件
 ```
 post localhost:9000/api/ckan/resource_create
