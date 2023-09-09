@@ -122,7 +122,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定資料集之id/name欄位)**<br>
-2. **\*userID(指定使用者之id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
@@ -142,7 +142,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定組織之id/name欄位)**<br>
-2. **\*user(指定使用者之id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
@@ -162,7 +162,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定群組之id/name欄位)**<br>
-2. **\*user(指定使用者之id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
