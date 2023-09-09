@@ -32,7 +32,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定資料集之id/name欄位)**<br>
-2. **\*userID(指定使用者之id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 
 ## organization_member_delete｜對指定組織刪除指定使用者之權限
 ```
@@ -50,7 +50,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(指定組織之id/name欄位)**<br>
-2. **\*userID(指定使用者之id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 
 ## group_member_delete｜群組剔除指定使用者
 ```
@@ -68,7 +68,7 @@ Authorization
 
 ### application/json指定參數之定義(\*為必填)
 1. **\*id(群組id/name欄位)**<br>
-2. **\*user(要剔除的使用者帳號id/name欄位)**<br>
+2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 
 ## package_purge｜抹除資料集
 ```
