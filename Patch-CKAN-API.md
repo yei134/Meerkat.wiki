@@ -1,4 +1,4 @@
-## group_organization_patch｜將指定群組改為其他組織
+## 【註解】group_organization_patch｜將指定群組改為其他組織
 ```
 patch localhost:9000/api/ckan/group_organization_patch
 ```
