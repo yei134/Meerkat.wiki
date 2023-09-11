@@ -261,3 +261,22 @@ Authorization(ckan token)
 ex.
 get localhost:9000/api/ckan/organization_list_for_user?id=test1
 ```
+
+## package_group_list｜獲得指定資料及的群組列表
+```
+get localhost:9000/api/ckan/package_group_list
+```
+正常頁面響應：獲得指定資料及的群組列表<br>
+正常命令響應：200 or 304<br>
+
+#### headers
+Authorization(ckan token)
+### 指定參數之定義
+#### params
+1. id<br>
+  > 要查詢的`package_id`/`package_name`
+
+```
+ex.
+get localhost:9000/api/ckan/package_group_list?id=ihd-ct
+```
