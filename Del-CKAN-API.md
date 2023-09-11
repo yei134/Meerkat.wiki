@@ -93,3 +93,21 @@ Authorization
   > `true`:只抹除公有
   
   > `false`:兩邊抹除
+
+## organization_group_delete｜刪除指定組織裡的群組列表
+```
+delete localhost:9000/api/ckan/organization_group_delete
+```
+### (必要)Header參數
+```
+Authorization
+```
+正常頁面響應：
+> 請求成功`200`
+> 請求失敗`500`
+
+<br>
+
+### application/json指定參數之定義(\*為必填)
+1. **\*id(組織id/name欄位)**<br>
+2. **\*groups(陣列，指定群組之id/name欄位列表)**<br>
