@@ -146,7 +146,7 @@ Authorization
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
-## group_member_edit｜對指定群組更新指定使用者之權限
+## 【註解】group_member_edit｜對指定群組更新指定使用者之權限
 ```
 post localhost:9000/api/ckan/group_member_edit
 ```
@@ -166,7 +166,7 @@ Authorization
 3. **\*role(指定權限等級)**<br>
   > `admin`/`editor`/`member`
 
-## organization_group_append｜給指定組織新增群組
+## 【註解】organization_group_append｜給指定組織新增群組
 ```
 post localhost:9000/api/ckan/organization_group_append
 ```
