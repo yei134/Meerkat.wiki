@@ -25,6 +25,19 @@ Authorization(ckan token)
 #### params
 1. datasetName(資料集的name欄位)<br>
 
+## user_info｜獲得指定使用者資訊
+```
+get localhost:9000/api/ckan/user_info
+```
+正常頁面響應：指定使用者之詳細資訊的json格式<br>
+正常命令響應：200 or 304<br>
+
+### 指定參數之定義
+#### headers
+Authorization(ckan token)
+#### params
+1. id(使用者的username/id欄位)<br>
+
 ```
 ex.
 localhost:9000/api/ckan/package_show?datasetName=x-ray
