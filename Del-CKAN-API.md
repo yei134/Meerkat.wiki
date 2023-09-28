@@ -52,7 +52,7 @@ Authorization
 1. **\*id(指定組織之id/name欄位)**<br>
 2. **\*users(陣列，指定使用者之id/name欄位列表)**<br>
 
-## group_member_delete｜群組剔除指定使用者
+## 【註解】group_member_delete｜群組剔除指定使用者
 ```
 delete localhost:9000/api/ckan/group_member_delete
 ```
@@ -94,7 +94,7 @@ Authorization
   
   > `false`:兩邊抹除
 
-## organization_group_delete｜刪除指定組織裡的群組列表
+## 【註解】organization_group_delete｜刪除指定組織裡的群組列表
 ```
 delete localhost:9000/api/ckan/organization_group_delete
 ```
