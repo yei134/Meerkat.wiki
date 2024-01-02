@@ -40,7 +40,7 @@ Authorization(ckan token)
 
 ```
 ex.
-localhost:9000/api/ckan/package_show?datasetName=x-ray
+localhost:9000/api/ckan/user_info?id=emilyhwang-tw
 ```
 ## package_search｜獲得資料集列表（附帶查詢、限制筆數等參數）
 ```
@@ -76,7 +76,7 @@ get localhost:9000/api/ckan/group_list
 
 ### 指定參數之定義
 #### params
-1. id(組織id/name欄位)<br>
+1. id(群組id/name欄位)<br>
   > 若不填入id則回傳所有群組
 ```
 ex.
@@ -199,7 +199,7 @@ ex.
 get localhost:9000/api/ckan/tag_info?id=mri
 ```
 
-## organization_info｜獲得指定群組資訊
+## organization_info｜獲得指定組織資訊
 ```
 get localhost:9000/api/ckan/organization_info
 ```
